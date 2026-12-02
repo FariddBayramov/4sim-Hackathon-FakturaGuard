@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fakturaguard": {
+      "command": "py",
+      "args": ["fakturaguard_mcp.py"]
+    }
+  }
+}
